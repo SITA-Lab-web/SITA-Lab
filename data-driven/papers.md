@@ -26,7 +26,9 @@ This folder collects papers from the **data-driven optimization** research direc
 | Year | Venue | Acronym | Paper | Links |
 | --- | --- | --- | --- | --- |
 | 2022 | IEEE Transactions on Cybernetics | ECCoEA | Edge-cloud co-evolutionary algorithms for distributed data-driven optimization problems | [Paper](https://ieeexplore.ieee.org/abstract/document/9965951/) |
+| 2024 | IEEE Transactions on Evolutionary Computation | MASOIE | Multi-Agent Swarm Optimization With Adaptive Internal and External Learning for Complex Consensus-Based Distributed Optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/10477458) / [Code](MASOIE_TEVC2024_Code/) |
 | 2024 | IEEE Transactions on Services Computing | CrowdEC | Crowdec: Crowdsourcing-based evolutionary computation for distributed optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/10618890/) / [Dataset](https://archive.ics.uci.edu/ml/index.php) |
+| 2025 | IEEE Transactions on Evolutionary Computation | CCSA-DES | Multi-Agent Evolution Strategy With Cooperative and Cumulative Step Adaptation for Black-Box Distributed Optimization | [Paper](https://ieeexplore.ieee.org/document/10824905) / [Code](CCSA_DES_TEVC2025_Code/) |
 | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | ECCoEA-ASAA | Distributed Data-Driven Evolutionary Optimization With Surrogate Ensemble Strategies | [Paper](https://ieeexplore.ieee.org/abstract/document/11493572/) |
 
 ## Feature Selection

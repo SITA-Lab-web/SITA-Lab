@@ -17,6 +17,7 @@ This repository collects paper lists and related public resources for research d
 | Resource | Entry |
 | --- | --- |
 | Datasets | [Datasets](Datasets/README.md) |
+| Black-box CDO Competition (benchmark + platform) | [CDO_Competition](Datasets/CDO_Competition/README.md) |
 
 ## Repository Structure
 
@@ -27,15 +28,26 @@ This repository collects paper lists and related public resources for research d
 |   `-- logo.jpg
 |-- Datasets/
 |   |-- README.md
+|   |-- CDO_Competition/
+|   |   |-- README.md
+|   |   |-- Benchmarks/
+|   |   |-- framework/
+|   |   |-- proposal_2024.pdf
+|   |   |-- proposal_2025.pdf
+|   |   |-- TEVC2024-MASOIE/
+|   |   |-- user_implement/
+|   |   `-- util/
 |   `-- WAIRD/
 |       |-- WAIR-D_DOWNTILT_5_insert_code/
 |       `-- WAIRD_DOWNTILT_5/
 `-- data-driven/
     |-- BLS_LLSO_Code/
     |-- CA-LLSO_Code/
+    |-- CCSA_DES_TEVC2025_Code/
     |-- DEAOE_Code/
     |-- eToSADE_Code/
     |-- HRCEA_Code/
+    |-- MASOIE_TEVC2024_Code/
     `-- papers.md
 ```
 
