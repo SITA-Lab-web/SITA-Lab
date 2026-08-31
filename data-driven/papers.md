@@ -14,7 +14,7 @@ This folder collects papers from the **data-driven optimization** research direc
 | 2023 | IEEE Transactions on Systems, Man, and Cybernetics: Systems | HRCEA | A hybrid regressor and classifier-assisted evolutionary algorithm for expensive optimization with incomplete constraint information | [Paper](https://ieeexplore.ieee.org/document/10093887/1000) / [Code](HRCEA_Code/) |
 | 2023 | CEC | BLS-LLSO | BLS-LLSO: Towards Scalable and Efficient Swarm Optimization for High-Dimensional Expensive Problems | [Paper](http://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype102/7xusM-cec_pap172s2.pdf) / [Code](BLS_LLSO_Code/) |
 | 2023 | ICACI | CSADE | A constrained sampling assisted differential evolution for expensive optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/10146134/) |
-| 2024 | IEEE Transactions on Evolutionary Computation | CESAEA | A classifier-ensemble-based surrogate-assisted evolutionary algorithm for distributed data-driven optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/10418547/) |
+| 2024 | IEEE Transactions on Evolutionary Computation | CESAEA | A classifier-ensemble-based surrogate-assisted evolutionary algorithm for distributed data-driven optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/10418547/) / [Code](CESAEA_Code/) |
 | 2024 | IEEE Transactions on Cybernetics | AIEA | AIEA: An asynchronous influence-based evolutionary algorithm for expensive many-objective optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/10786485/) |
 | 2025 | CEC | AC-LMPSO | Entropy-Guided Level Learning for High-Dimensional Expensive Multi-Objective Optimization | [Paper](http://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype102/PNF9e-cec_pap562s2.pdf) |
 | 2025 | SMC | TBLSO-IF | A Tree-Based Broad Learning System-Assisted Evolutionary Algorithm with Incremental Learning for Expensive Optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/11342809/) |
@@ -25,9 +25,9 @@ This folder collects papers from the **data-driven optimization** research direc
 
 | Year | Venue | Acronym | Paper | Links |
 | --- | --- | --- | --- | --- |
-| 2022 | IEEE Transactions on Cybernetics | ECCoEA | Edge-cloud co-evolutionary algorithms for distributed data-driven optimization problems | [Paper](https://ieeexplore.ieee.org/abstract/document/9965951/) |
+| 2022 | IEEE Transactions on Cybernetics | ECCoEA | Edge-cloud co-evolutionary algorithms for distributed data-driven optimization problems | [Paper](https://ieeexplore.ieee.org/abstract/document/9965951/) / [Code](ECCoEA_Code/) |
 | 2024 | IEEE Transactions on Services Computing | CrowdEC | Crowdec: Crowdsourcing-based evolutionary computation for distributed optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/10618890/) / [Dataset](https://archive.ics.uci.edu/ml/index.php) |
-| 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | ECCoEA-ASAA | Distributed Data-Driven Evolutionary Optimization With Surrogate Ensemble Strategies | [Paper](https://ieeexplore.ieee.org/abstract/document/11493572/) |
+| 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | ECCoEA-ASAA | Distributed Data-Driven Evolutionary Optimization With Surrogate Ensemble Strategies | [Paper](https://ieeexplore.ieee.org/abstract/document/11493572/) / [Code](ECCoEA-ASAA_Code/)	|
 
 ## Feature Selection
 

@@ -33,7 +33,10 @@ This repository collects paper lists and related public resources for research d
 `-- data-driven/
     |-- BLS_LLSO_Code/
     |-- CA-LLSO_Code/
+    |-- CSSAEA_Code/
     |-- DEAOE_Code/
+    |-- ECCoEA_Code/
+    |-- ECCoEA-ASAA_Code/
     |-- eToSADE_Code/
     |-- HRCEA_Code/
     `-- papers.md
