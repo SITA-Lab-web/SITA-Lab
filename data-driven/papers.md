@@ -19,7 +19,6 @@ This folder collects papers from the **data-driven optimization** research direc
 | 2025 | CEC | AC-LMPSO | Entropy-Guided Level Learning for High-Dimensional Expensive Multi-Objective Optimization | [Paper](http://linklings.s3.amazonaws.com/organizations/WCCI/wcci2026/submissions/stype102/PNF9e-cec_pap562s2.pdf) |
 | 2025 | SMC | TBLSO-IF | A Tree-Based Broad Learning System-Assisted Evolutionary Algorithm with Incremental Learning for Expensive Optimization | [Paper](https://ieeexplore.ieee.org/abstract/document/11342809/) |
 | 2025 | ICONIP | CLCNN | A Surrogate-Assisted Level-Based Learning Swarm Optimizer for Convolutional Neural Network Architecture Search | [Paper](https://link.springer.com/chapter/10.1007/978-981-96-6948-6_17) |
-| 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | ECCoEA-ASAA | Distributed Data-Driven Evolutionary Optimization With Surrogate Ensemble Strategies | [Paper](https://ieeexplore.ieee.org/abstract/document/11493572/) |
 
 ## Distributed, Edge-cloud, and Crowdsourcing Optimization
 
